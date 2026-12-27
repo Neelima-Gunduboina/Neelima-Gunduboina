@@ -2,7 +2,7 @@
 
 QA Engineer with 4+ years of experience in Banking and Insurance domains, based in London, UK.
 
-I specialise in manual testing, API testing, SQL validation, and end-to-end business workflow testing — and I'm actively building automation skills with Selenium and Playwright.
+I specialise in manual testing, API testing, SQL validation, and end-to-end business workflow testing — and I'm actively building automation skills with Selenium.
 
 ---
 
@@ -11,7 +11,6 @@ I specialise in manual testing, API testing, SQL validation, and end-to-end busi
 **Test Automation:**
 
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33)
 ![TestNG](https://img.shields.io/badge/TestNG-D9541E)
 ![REST Assured](https://img.shields.io/badge/REST%20Assured-1E8C4E)
 ![Page Object Model](https://img.shields.io/badge/Page%20Object%20Model-5B4B8A)
@@ -39,7 +38,6 @@ I specialise in manual testing, API testing, SQL validation, and end-to-end busi
 **Languages:**
 
 ![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
 **CI/CD & DevOps:**
 
@@ -82,7 +80,7 @@ End-to-end fund transfer and bill payment flows with balance reconciliation.
 ### [ai-banking-qa-portfolio](https://github.com/Neelima-Gunduboina/ai-banking-qa-portfolio)
 [![CI](https://github.com/Neelima-Gunduboina/ai-banking-qa-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Neelima-Gunduboina/ai-banking-qa-portfolio/actions/workflows/ci.yml)
 
-Playwright + TypeScript framework for the same banking app, covering UI, API, visual regression and accessibility (WCAG 2.1 AA) tests across Chromium, Firefox and WebKit. It also adds Claude-powered GenAI tooling with a human review step: self-healing locators, test generation from requirements, and AI triage of CI failures. Includes a [WCAG 2.1 AA accessibility audit](https://github.com/Neelima-Gunduboina/ai-banking-qa-portfolio/blob/main/docs/accessibility-findings.md) of the bank (7 issues).
+Test automation framework for the same banking app, covering UI, API, visual regression and accessibility (WCAG 2.1 AA) tests across Chromium, Firefox and WebKit. It also adds Claude-powered GenAI tooling with a human review step: self-healing locators, test generation from requirements, and AI triage of CI failures. Includes a [WCAG 2.1 AA accessibility audit](https://github.com/Neelima-Gunduboina/ai-banking-qa-portfolio/blob/main/docs/accessibility-findings.md) of the bank (7 issues).
 
 ---
 
@@ -90,7 +88,7 @@ Playwright + TypeScript framework for the same banking app, covering UI, API, vi
 
 I'm working toward a Quality Engineer / SDET role in financial services.
 
-- **Now:** automation fundamentals from a blank file: Java, Selenium + POM, REST Assured, SQL and test design, then Docker, framework design, CI and Playwright
+- **Now:** automation fundamentals from a blank file: Java, Selenium + POM, REST Assured, SQL and test design, then Docker, framework design and CI
 - **Next:** Python for testers and testing LLM applications: evaluation, agents and MCP
 
 ---

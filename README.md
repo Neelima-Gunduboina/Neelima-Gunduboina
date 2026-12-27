@@ -6,22 +6,61 @@ I specialise in manual testing, API testing, SQL validation, and end-to-end busi
 
 ---
 
-## What I Work With
+## 💻 Tech Stack
 
-**Testing**
-Manual · Functional · Regression · Sanity · Smoke · End-to-End · API · Data Migration · Release Validation
+**Test Automation:**
 
-**Tools**
-Postman · Jira · Zephyr · Azure DevOps · GitHub · Jenkins (basic)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33)
+![TestNG](https://img.shields.io/badge/TestNG-D9541E)
+![REST Assured](https://img.shields.io/badge/REST%20Assured-1E8C4E)
+![Page Object Model](https://img.shields.io/badge/Page%20Object%20Model-5B4B8A)
+![Accessibility (WCAG 2.1 AA)](https://img.shields.io/badge/Accessibility%20%28WCAG%202.1%20AA%29-005A9C)
 
-**Automation**
-Selenium WebDriver · Java · TestNG · Playwright · TypeScript · Page Object Model · REST Assured · GitHub Actions CI/CD
+**Testing:**
 
-**Database**
-SQL · Oracle · Backend Data Validation
+![Manual](https://img.shields.io/badge/Manual-0F766E)
+![Functional](https://img.shields.io/badge/Functional-0F766E)
+![Regression](https://img.shields.io/badge/Regression-0F766E)
+![Smoke & Sanity](https://img.shields.io/badge/Smoke%20%26%20Sanity-0F766E)
+![End-to-End](https://img.shields.io/badge/End--to--End-0F766E)
+![API](https://img.shields.io/badge/API-0F766E)
+![Data Migration](https://img.shields.io/badge/Data%20Migration-0F766E)
+![Release Validation](https://img.shields.io/badge/Release%20Validation-0F766E)
 
-**Domains**
-Banking (Oracle FLEXCUBE / Citi Bank) · Insurance (Royal London)
+**API, Test Management & Database:**
+
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![Zephyr](https://img.shields.io/badge/Zephyr-1D7AFC)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![Oracle](https://img.shields.io/badge/Oracle-C74634)
+
+**Languages:**
+
+![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+**CI/CD & DevOps:**
+
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7)
+![Jenkins (basic)](https://img.shields.io/badge/Jenkins%20%28basic%29-D24939?logo=jenkins&logoColor=white)
+
+**AI in QA:**
+
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?logo=claude&logoColor=white)
+![Self-Healing Locators](https://img.shields.io/badge/Self--Healing%20Locators-6D28D9)
+![AI Test Generation](https://img.shields.io/badge/AI%20Test%20Generation-6D28D9)
+![AI Failure Triage](https://img.shields.io/badge/AI%20Failure%20Triage-6D28D9)
+![Human-in-the-Loop](https://img.shields.io/badge/Human--in--the--Loop-2F7D6D)
+
+**Domains:**
+
+![Banking: Oracle FLEXCUBE • Citi](https://img.shields.io/badge/Banking%3A%20Oracle%20FLEXCUBE%20%E2%80%A2%20Citi-1E3A8A)
+![Insurance: Royal London](https://img.shields.io/badge/Insurance%3A%20Royal%20London-4C1D95)
 
 ---
 
